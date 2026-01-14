@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "android": {
+      "package": "com.conviilock.com"
+    },
+    "scheme": "convii",
+    "extra": {
+      "eas": {
+        "projectId": "89056943-434f-42a7-8e97-83284276cd89"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/89056943-434f-42a7-8e97-83284276cd89"
+    },
+    "ios": {}
+  }
+}

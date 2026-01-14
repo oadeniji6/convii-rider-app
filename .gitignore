@@ -1,0 +1,58 @@
+# Node / Expo / React Native
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Expo build artifacts
+dist/
+web-build/
+.expo/
+.expo-shared/
+.expo-dev/
+
+# Mac / Windows / OS junk
+.DS_Store
+Thumbs.db
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+eas.json.local
+
+# Logs / cache
+logs/
+.metro-cache/
+.cache/
+tmp/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+
+# iOS
+ios/build/
+ios/Pods/
+ios/*.xcodeproj/project.xcworkspace/
+ios/*.xcworkspace/
+*.xcuserdata/
+
+# Expo updates cache
+.expo-updates/
+
+# Coverage / tests
+coverage/
+.jest/
+
+# Generated assets
+assets/*.png
+assets/*.jpg
